@@ -1,4 +1,4 @@
 python yolo_detect.py --model my_model.pt --source usb0 --resolution 1280x720 -> for PC webcam
 
 
-python yolo_detect.py --model my_model.pt --source rtsp://192.168.1.5:8080/h264.sdp --resolution 720x720 -> for external webcam
+python yolo_detect.py --model my_model.pt --source rtsp://100.89.137.28:8080/h264.sdp --resolution 720x720 -> for external webcam
